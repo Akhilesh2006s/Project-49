@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="theme-color" content="#FFFFFF" />
 <title>Projects &middot; ANXA Infra</title>
-<meta name="description" content="Selected work by ANXA Infra in Hyderabad: Dacharla Pride Business Park, designed and built by ANXA Infra from foundation to handover, plus Lalwani Palace and private residences." />
+<meta name="description" content="Selected work by ANXA Infra: Dacharla Pride Business Park on ECIL-Keesara Rd (approx. 80,000 sq ft, 2 cellars + G+4), an own venture designed and built by ANXA Infra, plus Lalwani Palace and private residences." />
 <link rel="icon" href="/favicon.ico" sizes="48x48" />
 <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png" />
 <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
@@ -14,31 +14,48 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&family=Archivo:wdth,wght@100..125,400..900&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="/anxa.css" />
 <style>
-.cs{padding:clamp(50px,6vw,80px) 0;border-bottom:1px solid var(--rule)}
-.cs-top{align-items:start}
-.cs-top .k{grid-column:1/2;font:500 12px/1 var(--mono);color:var(--mid);padding-top:10px}
-.cs-h{grid-column:2/8;min-width:0}
-.cs-h .lab{margin-bottom:18px;color:var(--steel)}
-.cs-h h2{font-size:clamp(44px,4.6vw,84px)}
-.cs-h h2 .b{white-space:normal;display:inline}
+.cs{padding:clamp(50px,6vw,90px) 0;border-bottom:1px solid var(--rule)}
+.cs-head{align-items:end}
+.cs-head .k{grid-column:1/2;font:500 12px/1 var(--mono);color:var(--mid);align-self:start;padding-top:10px}
+.cs-ttl{grid-column:2/13;min-width:0}
+.cs-ttl .lab{margin-bottom:18px;color:var(--steel)}
+.cs-ttl h2{font-size:clamp(56px,8.4vw,150px)}
+.cs-ttl h2 .b{white-space:normal;display:inline}
+.cs-hero{position:relative;margin:clamp(30px,3.5vw,52px) 0 0;overflow:hidden;background:var(--frost)}
+.cs-hero img{display:block;width:100%;aspect-ratio:2.1/1;object-fit:cover;transform:scale(1.04);transition:transform 2.4s cubic-bezier(.2,.8,.2,1)}
+.cs-hero.in img,.cs-hero:hover img{transform:scale(1)}
+.cs-hero figcaption{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-between;gap:12px;padding:16px 20px;font:500 11px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:#fff;background:linear-gradient(transparent,rgba(20,18,16,.55))}
+.cs-figs{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1.5px solid var(--ink)}
+.cs-figs div{padding:clamp(22px,2.6vw,38px) clamp(14px,1.6vw,24px) clamp(18px,2vw,28px);border-right:1px solid var(--rule);min-width:0}
+.cs-figs div:last-child{border-right:0}
+.cs-figs b{display:block;font:800 clamp(40px,5.4vw,96px)/.9 var(--head);font-stretch:112%;letter-spacing:-.03em;color:var(--ink)}
+.cs-figs div:nth-child(2) b{color:var(--steel)}
+.cs-figs span{display:block;margin-top:12px;font:500 11px/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--mid)}
+.cs-body{margin-top:clamp(44px,5vw,80px);align-items:start}
+.cs-sum{grid-column:2/8;min-width:0;max-width:64ch}
+.cs-sum .lab,.cs-tx .lab{margin-bottom:16px;color:var(--steel)}
+.cs-sum .lead{font:700 clamp(22px,2vw,30px)/1.25 var(--head);font-stretch:105%;color:var(--ink);margin:0 0 20px;text-transform:none;letter-spacing:-.01em}
+.cs-sum p:not(.lab):not(.lead){margin:0 0 14px;color:#5A5754;font-size:17px;line-height:1.65}
 .cs-tx{grid-column:9/13;min-width:0}
-.cs-tx p{margin:0 0 26px;color:#5A5754}
-.cs-tx dl{border-top:1.5px solid var(--ink)}
-.cs-tx dl div{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--rule);font-size:14px}
-.cs-tx dt{font:500 11px/1.6 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--mid)}
-.cs-tx dd{margin:0;text-align:right}
-.cs-film{margin:clamp(36px,4vw,56px) 0 0;position:relative}
+.cs-tx dl{border-top:1.5px solid var(--ink);margin:0}
+.cs-tx dl div{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid var(--rule);font-size:14px}
+.cs-tx dt{font:500 11px/1.6 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--mid);white-space:nowrap}
+.cs-tx dd{margin:0;text-align:right;line-height:1.5;color:var(--ink)}
+.cs-sub{margin-top:clamp(60px,7vw,110px);align-items:end}
+.cs-sub .lab{grid-column:1/4;color:var(--steel)}
+.cs-sub h3{grid-column:4/13;font-size:clamp(40px,5.4vw,96px)}
+.cs-film{margin:clamp(26px,3vw,40px) 0 0}
 .cs-film video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:var(--frost)}
 .cs-film figcaption{margin-top:12px}
-.cs-steps{list-style:none;margin:clamp(28px,3vw,40px) 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:24px;counter-reset:none}
+.cs-steps{list-style:none;margin:clamp(28px,3vw,40px) 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
 .cs-steps li{min-width:0;border-top:1.5px solid var(--ink);padding-top:14px}
 .cs-steps img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;background:var(--frost);margin-bottom:14px;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
 .cs-steps li:hover img{transform:scale(1.03)}
 .cs-steps .n{font:500 11px/1 var(--mono);color:var(--steel);letter-spacing:.08em;margin-right:10px}
 .cs-steps b{font:800 18px/1.1 var(--head);font-stretch:112%;text-transform:uppercase;letter-spacing:-.01em}
 .cs-steps p{margin:8px 0 0;font-size:14px;color:#5A5754}
-@media (max-width:1000px){.cs-steps{grid-template-columns:1fr 1fr}.cs-h h2{font-size:7.4vw}}
-@media (max-width:620px){.cs-steps{grid-template-columns:1fr;gap:28px}}
+@media (max-width:1000px){.cs-steps{grid-template-columns:1fr 1fr}.cs-ttl h2{font-size:10vw}.cs-sub h3{font-size:8.6vw}.cs-figs{grid-template-columns:1fr 1fr}.cs-figs div:nth-child(2){border-right:0}.cs-figs div:nth-child(-n+2){border-bottom:1px solid var(--rule)}.cs-hero img{aspect-ratio:16/10}}
+@media (max-width:620px){.cs-steps{grid-template-columns:1fr;gap:28px}.cs-hero figcaption{font-size:10px;padding:12px 14px}.cs-figs b{font-size:12vw}}
 </style>
 </head>
 <body>
@@ -57,20 +74,45 @@
     <div class="g12 row" style="padding-bottom:50px"><p class="rv">A few of the buildings our teams have designed and delivered in Hyderabad, from a business park to homes made for one family.</p></div>
   </div>
 </section>
-<section><div class="wrap"><article class="cs rv" id="dacharla">
-  <div class="g12 cs-top">
+<section><div class="wrap"><article class="cs" id="dacharla">
+  <div class="g12 cs-head rv">
     <span class="k">01 / 04</span>
-    <div class="cs-h"><p class="lab">[ Case study &middot; Designed &amp; built by ANXA Infra ]</p><h2 class="H">Dacharla Pride <span class="b">Business Park</span></h2></div>
-    <div class="cs-tx">
-      <p>A glass-fronted commercial building with angled white floor bands and dark timber-toned fins. ANXA Infra designed it and built it, carrying one point of responsibility from the first footing to handover.</p>
-      <dl><div><dt>Type</dt><dd>Commercial &middot; Business park</dd></div><div><dt>City</dt><dd>Hyderabad</dd></div><div><dt>Our role</dt><dd>Design &amp; build</dd></div><div><dt>Scope</dt><dd>Design &middot; Structure &middot; Facade &middot; Handover</dd></div></dl>
+    <div class="cs-ttl"><p class="lab">[ Case study &middot; Own venture &middot; ECIL&ndash;Keesara Rd ]</p><h2 class="H">Dacharla Pride <span class="b">Business Park</span></h2></div>
+  </div>
+  <figure class="cs-hero rv"><img src="/img/dacharla/dacharla-hero.jpg" alt="Dacharla Pride Business Park at dusk, glass facade with angled white floor bands and the lit roof sign" /><figcaption><span>Completed 2026</span><span>Commercial &middot; Business park</span></figcaption></figure>
+  <div class="cs-figs rv">
+    <div><b>80,000</b><span>sq. ft. approx.</span></div>
+    <div><b>G+4</b><span>floors + amenities</span></div>
+    <div><b>2</b><span>cellars</span></div>
+    <div><b>2026</b><span>completed</span></div>
+  </div>
+  <div class="g12 cs-body">
+    <div class="cs-sum rv">
+      <p class="lab">[ Summary ]</p>
+      <p class="lead">A flagship ANXA Infra venture, built with ownership, conviction and a long-term commercial vision.</p>
+      <p>Taken from concept to execution with discipline, accountability and purpose, Dacharla Pride shows how we create business-ready infrastructure that is built to last.</p>
+      <p>Set on the growing ECIL&ndash;Keesara corridor, with access to key regional routes and the Outer Ring Road, the building is designed for businesses that value connectivity, visibility and room to grow. More than a commercial building, it reflects our commitment to spaces that help businesses operate, expand and create lasting value.</p>
+    </div>
+    <div class="cs-tx rv">
+      <p class="lab">[ Project details ]</p>
+      <dl>
+        <div><dt>Location</dt><dd>ECIL&ndash;Keesara Rd, Telangana</dd></div>
+        <div><dt>Completion year</dt><dd>2026</dd></div>
+        <div><dt>Client</dt><dd>Own venture</dd></div>
+        <div><dt>Project size</dt><dd>Approx. 80,000 sq. ft.<br />2 cellars, Ground + 4 floors + amenities</dd></div>
+        <div><dt>Type</dt><dd>Commercial &middot; Business park</dd></div>
+        <div><dt>Architecture</dt><dd>Zaki Associates</dd></div>
+        <div><dt>Structural design</dt><dd>Zaki Associates</dd></div>
+        <div><dt>Construction</dt><dd>ANXA Infra</dd></div>
+      </dl>
     </div>
   </div>
-  <figure class="cs-film">
+  <div class="g12 cs-sub rv"><p class="lab">[ The build ]</p><h3 class="H">From footing <span class="b">to handover.</span></h3></div>
+  <figure class="cs-film rv">
     <video src="/img/dacharla/dacharla-build.mp4" poster="/img/dacharla/dacharla-build-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Dacharla Pride build sequence, from foundation to the finished building"></video>
     <figcaption class="lab">[ Build sequence &middot; visualised from the design ]</figcaption>
   </figure>
-  <ol class="cs-steps">
+  <ol class="cs-steps rv">
     <li><img src="/img/dacharla/stage-1-foundation.jpg" alt="Foundation stage: column cages rising from the plinth" loading="lazy" /><span class="n">01</span><b>Foundation</b><p>Footings, plinth beams and column cages set out on the footprint.</p></li>
     <li><img src="/img/dacharla/stage-2-structure.jpg" alt="Structure stage: RCC frame complete" loading="lazy" /><span class="n">02</span><b>Structure</b><p>The RCC frame rises floor by floor, angled slab edges cast to the drawings.</p></li>
     <li><img src="/img/dacharla/stage-3-facade.jpg" alt="Facade stage: glazing and cladding bands going on" loading="lazy" /><span class="n">03</span><b>Facade</b><p>Glazing, white cladding bands and vertical fins wrap the frame.</p></li>
